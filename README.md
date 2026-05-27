@@ -6,15 +6,15 @@
  ## How is this project different from the tutorial video?
  There's a clear big difference—
  - The tutorial video only teaches you these things:
-  - asset creation
-  - blender tools (like geometry nodes)
-  - architectural basics
-  - keyframe animation
-  - character animation (mixamo imported animation) etc.
+   - asset creation
+   - blender tools (like geometry nodes)
+   - architectural basics
+   - keyframe animation
+   - character animation (mixamo imported animation) etc.
  - Whereas, my edition taught me a lot more apart from those things:
-  - first steps into the art of cinematography (precise camera movements/transitions seemlessly synced with the background music)
-  - immersive storytelling where every element ties to the other
-  - art direction by choosing the perfect inclusion time of the 3D character, the sword lightning, and deciding exactly when should the video end to give a visually stunning experience
-  - choosing the background song, "Land of the Heroes" by Alan Walker, was itself an artistic choice. The beats and the lyrics both align perfectly well with the story— a legendary sword made for a legendary hero... or say, for a savior.
+   - first steps into the art of cinematography (precise camera movements/transitions seemlessly synced with the background music)
+   - immersive storytelling where every element ties to the other
+   - art direction by choosing the perfect inclusion time of the 3D character, the sword lightning, and deciding exactly when should the video end to give a visually stunning experience
+   - choosing the background song, "Land of the Heroes" by Alan Walker, was itself an artistic choice. The beats and the lyrics both align perfectly well with the story— a legendary sword made for a legendary hero... or say, for a savior.
 
 Overall, this project demonstrates how I can bring imaginary (but visionary) scenarios to life through artistic expressions.
